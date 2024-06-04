@@ -13,7 +13,7 @@ sudo apt-get install git cmake build-essential libluajit-5.1-dev libmariadb-dev-
  
 **[2. Baixe o código-fonte]**
 
-    cd /home/ && git clone --recursive https://github.com/otg-br/global-11x.git
+    cd /home/ && git clone --recursive https://github.com/otg-br/otg-server.git
 
 **[3. Gere os arquivos de construção]**
 
