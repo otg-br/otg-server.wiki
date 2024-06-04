@@ -1,6 +1,6 @@
 ![enter image description here](https://i.postimg.cc/MTGqtx4h/otgserver-logo-arte.png)
 
-O **Otg Server** aconselha uso do Debian 10, 11
+O **Otg Server** aconselha uso do Debian 10, 11 **(SEMPRE EM 64 BITS)**
 
 **[1. Instale o software necessário]**
 	O comando a seguir instalará Git, CMake, um compilador e as bibliotecas usadas pelo The Forgotten Server.
