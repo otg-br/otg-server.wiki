@@ -18,7 +18,7 @@ O **Otg Server** aconselha uso do Debian 10, 11 **(SEMPRE EM 64 BITS)**
 
 **[3. Gere os arquivos de construção]**
 
-    cd /home/global-11x/engine && mkdir build && cd build && cmake .. && make -j`nproc`
+    cd /home/otg-server/engine && mkdir build && cd build && cmake .. && make -j`nproc`
 
 **[4. Instale o LAMP]**
 https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11
